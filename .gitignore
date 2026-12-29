@@ -1,0 +1,6 @@
+.env
+node_modules/
+npm-debug.log*
+*.bak
+*.bak2
+check_err2.html
